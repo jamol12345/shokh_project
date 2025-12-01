@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+section {
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.562), rgba(28, 195, 224, 0.5), rgba(0, 0, 0, .5)), url(back6.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+
+
+}
+
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: 0 auto;
+    height: 10vh;
+    align-items: center;
+}
+
+.logo i {
+    color: white;
+    font-size: 40px;
+}
+
+.logo a {
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    margin-left: 5px;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+header ul {
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    width: 50%;
+}
+
+header ul li a {
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300px "wdth" 100;
+}
+
+.logo {
+    align-items: center;
+    display: flex;
+}
+
+.home-main {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    height: 50vh;
+    flex-direction: column;
+}
+
+.home-main h1 {
+    text-transform: uppercase;
+    font-size: 60px;
+    color: white;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300px;
+    font-style: normal;
+}
+
+.home-main span {
+    color: aquamarine;
+}
+
+.home-main button {
+    padding: 10px 25px;
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+    text-transform: uppercase;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
